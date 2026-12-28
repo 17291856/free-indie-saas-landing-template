@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PulseAPI — AI Developer Tool Landing Page Template</title>
+  <style>
+    :root { --bg:#070a12; --surface:#0f1626; --line:#1f2c48; --txt:#eef3ff; --muted:#93a5c7; --acc:#7c6cff; --acc2:#3de0f0; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:radial-gradient(ellipse at top,#192045 0%,var(--bg) 55%); color:var(--txt); line-height:1.55; }
+    .container { max-width:1080px; margin:0 auto; padding:0 20px; }
+    nav { display:flex; justify-content:space-between; align-items:center; padding:20px 0; }
+    .logo { font-weight:900; font-size:19px; letter-spacing:-.02em; }
+    .logo span { color:var(--acc2); }
+    nav a { color:var(--muted); text-decoration:none; margin-left:20px; font-size:14px; font-weight:600; }
+    nav a.btn { background:var(--acc); color:#fff; padding:9px 16px; border-radius:9px; }
+    .hero { text-align:center; padding:64px 0 44px; }
+    .pill { display:inline-block; padding:5px 13px; border-radius:999px; background:#192241; border:1px solid #2e3d6b; color:var(--acc2); font-size:12px; font-weight:700; }
+    h1 { font-size:clamp(34px,6vw,60px); line-height:1.08; margin:16px 0; letter-spacing:-.03em; }
+    .lead { max-width:640px; margin:0 auto 28px; color:var(--muted); font-size:18px; }
+    .ctas { display:flex; justify-content:center; gap:12px; flex-wrap:wrap; margin-bottom:36px; }
+    .ctas a { padding:13px 24px; border-radius:10px; font-weight:800; text-decoration:none; font-size:15px; }
+    .ctas .p { background:linear-gradient(135deg,var(--acc),#5d9bff); color:#fff; }
+    .ctas .s { background:var(--surface); border:1px solid var(--line); color:var(--txt); }
+    .term { max-width:640px; margin:0 auto; background:#090d18; border:1px solid var(--line); border-radius:14px; text-align:left; padding:16px 18px; font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:13px; color:#b8d4ff; }
+    .term .g { color:#4be3a4; } .term .c { color:#67799e; }
+    .sec { padding:56px 0; }
+    .sec h2 { text-align:center; font-size:32px; margin:0 0 10px; }
+    .sec .sub { text-align:center; color:var(--muted); margin:0 0 32px; }
+    .feats { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:16px; }
+    .fcard { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:22px; }
+    .fcard h3 { margin:0 0 8px; font-size:18px; }
+    .fcard p { margin:0; color:var(--muted); font-size:14px; }
+    .toggle { display:flex; justify-content:center; align-items:center; gap:10px; margin-bottom:26px; font-size:14px; }
+    .switch { width:48px; height:26px; border-radius:999px; background:#233152; border:none; position:relative; cursor:pointer; }
+    .switch::after { content:""; width:20px; height:20px; border-radius:50%; background:var(--acc2); position:absolute; top:3px; left:4px; transition:left .16s; }
+    .switch.yr::after { left:24px; }
+    .pricing { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+    .pcard { background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:26px; display:flex; flex-direction:column; }
+    .pcard.pop { border-color:var(--acc); box-shadow:0 0 0 1px var(--acc); }
+    .pcard .price { font-size:40px; font-weight:900; margin:10px 0; }
+    .pcard .price small { font-size:14px; color:var(--muted); font-weight:600; }
+    .pcard ul { list-style:none; padding:0; margin:12px 0 22px; color:var(--muted); font-size:14px; flex:1; }
+    .pcard li { margin:8px 0; }
+    .pcard a { text-align:center; padding:11px; border-radius:9px; font-weight:800; text-decoration:none; background:#1b2847; color:var(--txt); }
+    .pcard.pop a { background:var(--acc); color:#fff; }
+    details { background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:14px 18px; margin-bottom:10px; max-width:760px; margin-left:auto; margin-right:auto; }
+    summary { font-weight:700; cursor:pointer; }
+    details p { color:var(--muted); font-size:14px; margin:10px 0 0; }
+    footer { border-top:1px solid var(--line); padding:28px 0 44px; text-align:center; color:var(--muted); font-size:12.5px; }
+    footer a { color:var(--acc2); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div class="logo">Pulse<span>API</span></div>
+      <div>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn" href="#pricing">Start Free</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <span class="pill">Template 01 · Dark AI &amp; Dev-Tool SaaS</span>
+      <h1>Ship reliable AI workflows<br/>in five lines of code.</h1>
+      <p class="lead">Swap this headline with your product promise. Zero-build, responsive HTML+CSS+JS template with pricing toggle, terminal block, and FAQ accordion.</p>
+      <div class="ctas">
+        <a class="p" href="#pricing">Get Started Free</a>
+        <a class="s" href="#features">Explore Features</a>
+      </div>
+      <div class="term">
+        <div><span class="c"># Install &amp; run your first call</span></div>
+        <div><span class="g">$</span> npm install @acme/pulse-sdk</div>
+        <div><span class="g">$</span> npx pulse init --template worker</div>
+        <div><span class="g">✓</span> Ready in 140ms · p99 latency 18ms</div>
+      </div>
+    </section>
+
+    <section class="sec" id="features">
+      <h2>Built for shipping fast</h2>
+      <p class="sub">Replace these 3 value cards with your core outcomes.</p>
+      <div class="feats">
+        <div class="fcard"><h3>Sub-20ms Edge Routing</h3><p>Automatic retries, streaming JSON output, and fallback providers configured from one file.</p></div>
+        <div class="fcard"><h3>Full Cost Observability</h3><p>Track tokens, latency, and error rates per workspace with webhook alerts before bills spike.</p></div>
+        <div class="fcard"><h3>Drop-In TypeScript SDK</h3><p>Zero bloat, strict types, and local mock mode for deterministic CI tests.</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="pricing">
+      <h2>Simple, predictable pricing</h2>
+      <p class="sub">Toggle monthly vs annual billing with live JS updates.</p>
+      <div class="toggle">
+        <span>Monthly</span>
+        <button class="switch" id="billSw" aria-label="Toggle annual billing"></button>
+        <span>Annual <strong style="color:#4be3a4;">(Save 20%)</strong></span>
+      </div>
+      <div class="pricing">
+        <div class="pcard">
+          <h3>Hobby</h3>
+          <div class="price" data-m="$0" data-y="$0">$0<small>/mo</small></div>
+          <ul><li>✓ 10,000 requests/mo</li><li>✓ Community support</li><li>✓ Local CLI debugger</li></ul>
+          <a href="#">Start Free</a>
+        </div>
+        <div class="pcard pop">
+          <h3>Pro</h3>
+          <div class="price" data-m="$29" data-y="$23">$29<small>/mo</small></div>
+          <ul><li>✓ 500,000 requests/mo</li><li>✓ Multi-region failover</li><li>✓ Email &amp; Slack alerts</li></ul>
+          <a href="#">Upgrade to Pro</a>
+        </div>
+        <div class="pcard">
+          <h3>Team</h3>
+          <div class="price" data-m="$99" data-y="$79">$99<small>/mo</small></div>
+          <ul><li>✓ Unlimited workspaces</li><li>✓ SSO &amp; audit logs</li><li>✓ Priority SLA support</li></ul>
+          <a href="#">Contact Sales</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="faq">
+      <h2>Frequently asked questions</h2>
+      <details><summary>Can I deploy this on GitHub Pages, Vercel, or Netlify?</summary><p>Yes — it is a single zero-build HTML file with inline CSS and JS.</p></details>
+      <details><summary>Is this free for commercial projects?</summary><p>Template 01 is MIT-licensed in the free GitHub repo. See the full 5-pack kit for 4 additional layouts.</p></details>
+      <details><summary>How do I connect a payment link?</summary><p>Replace each CTA button's href with your Gumroad, Payhip, Polar, or Stripe Checkout URL.</p></details>
+    </section>
+
+    <footer>
+      Replace with © 2026 Your Company. · Transparency / AI Disclosure: Template code drafted with AI assistance and verified locally.<br/>
+      Free sample from <a href="https://17291856.github.io/indie-game-asset-hub/">17291856 Indie Hub</a>
+    </footer>
+  </div>
+  <script>
+    const sw = document.getElementById("billSw");
+    sw.onclick = () => {
+      sw.classList.toggle("yr");
+      const yr = sw.classList.contains("yr");
+      document.querySelectorAll(".price").forEach((el) => {
+        el.innerHTML = `${yr ? el.dataset.y : el.dataset.m}<small>/mo</small>`;
+      });
+    };
+  </script>
+</body>
+</html>
